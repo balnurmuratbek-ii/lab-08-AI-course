@@ -1,4 +1,7 @@
 from __future__ import annotations
+import os, sys
+if os.getcwd() not in sys.path:
+    sys.path.insert(0, os.getcwd())
 import argparse, sys
 import numpy as np
 from lab08_core import ShopParams, day_outcome, describe_policy, greedy_policy, legal_mask, run_value_iteration, score_policy
