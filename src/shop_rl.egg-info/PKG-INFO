@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: shop-rl
+Version: 0.1.0
+Summary: Reinforcement Learning inventory control CLI with checkpointing
+Requires-Python: >=3.11
+Requires-Dist: numpy==2.1.3
+Provides-Extra: dev
+Requires-Dist: pytest==8.3.4; extra == "dev"

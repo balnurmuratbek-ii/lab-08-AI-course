@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/shop_rl/__init__.py
+src/shop_rl/cli.py
+src/shop_rl/rl.py
+src/shop_rl/storage.py
+src/shop_rl.egg-info/PKG-INFO
+src/shop_rl.egg-info/SOURCES.txt
+src/shop_rl.egg-info/dependency_links.txt
+src/shop_rl.egg-info/entry_points.txt
+src/shop_rl.egg-info/requires.txt
+src/shop_rl.egg-info/top_level.txt
+tests/test_shop_rl.py

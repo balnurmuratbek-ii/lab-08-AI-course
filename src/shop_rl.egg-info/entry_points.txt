@@ -1,0 +1,2 @@
+[console_scripts]
+shop-rl = shop_rl.cli:main
